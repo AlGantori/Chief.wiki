@@ -1,5 +1,7 @@
+## Problem
 How can I stop people form copying my seal I insert into my msword document or into ChiefArchitect layout and plan files.
 
+## Solution
 Protecting a professional seal (such as a PE, architectural, or land surveying stamp) from being stolen, lifted, or reused by others requires different strategies depending on whether you are working in **Microsoft Word** or **Chief Architect**.
 
 Because digital files can technically be screenshotted or unpacked, the goal is to make it as legally binding and technically difficult as possible to extract or manipulate your seal.
